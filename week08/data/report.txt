@@ -1,0 +1,8 @@
+Orders: 2
+Revenue: 295.00 TRY
+Average order: 147.50 TRY
+Best seller: Brownie (2)
+Items sold by category:
+  food: 3
+  coffee: 1
+Low stock: none

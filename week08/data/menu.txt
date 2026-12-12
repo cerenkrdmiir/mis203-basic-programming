@@ -1,6 +1,6 @@
-C01|Espresso|coffee|60.00|25
+C01|Espresso|coffee|60.00|24
 C02|White Mocha|coffee|95.00|12
 T01|Earl Grey|tea|50.00|20
 T02|Ihlamur|tea|45.00|15
-F01|Brownie|food|80.00|8
-F02|Kasarli Tost|food|75.00|14
+F01|Brownie|food|80.00|6
+F02|Kasarli Tost|food|75.00|13
